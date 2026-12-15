@@ -1,0 +1,395 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إدارة الأصناف والأسعار والتخفيضات — كصك ستور</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="bcd567c63b07ed52===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C80000',
+        'success': '#14532D',
+        'on-success': '#FFFFFF',
+        'success-container': '#C3FFCE',
+        'on-success-container': '#00210D',
+        'warning': '#904D00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDCC3',
+        'on-warning-container': '#2F1500',
+        'light-primary': '#9B0000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C80000',
+        'light-on-primary-container': '#FFD5CF',
+        'light-secondary': '#AB3426',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD6E5B',
+        'light-on-secondary-container': '#6D0201',
+        'light-tertiary': '#003CBD',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0050F4',
+        'light-on-tertiary-container': '#D7DDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#291714',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#F4D2CD',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EE',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FFE2DD',
+        'light-surface-container-highest': '#FDDBD5',
+        'light-on-surface': '#291714',
+        'light-surface-variant': '#FFDAD4',
+        'light-on-surface-variant': '#5D3F3A',
+        'light-outline': '#926F69',
+        'light-outline-variant': '#E7BDB6',
+        'light-inverse-surface': '#402B28',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4A8',
+        'dark-primary': '#FFB4A8',
+        'dark-on-primary': '#690000',
+        'dark-primary-container': '#C80000',
+        'dark-on-primary-container': '#FFD5CF',
+        'dark-secondary': '#FFB4A8',
+        'dark-on-secondary': '#690000',
+        'dark-secondary-container': '#8A1B11',
+        'dark-on-secondary-container': '#FF9A8A',
+        'dark-tertiary': '#B7C4FF',
+        'dark-on-tertiary': '#002681',
+        'dark-tertiary-container': '#0050F4',
+        'dark-on-tertiary-container': '#D7DDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#200F0C',
+        'dark-on-background': '#FDDBD5',
+        'dark-surface': '#200F0C',
+        'dark-surface-dim': '#200F0C',
+        'dark-surface-bright': '#4A3430',
+        'dark-surface-container-lowest': '#1A0A08',
+        'dark-surface-container-low': '#291714',
+        'dark-surface-container': '#2D1B18',
+        'dark-surface-container-high': '#392522',
+        'dark-surface-container-highest': '#45302C',
+        'dark-on-surface': '#FDDBD5',
+        'dark-surface-variant': '#5D3F3A',
+        'dark-on-surface-variant': '#E7BDB6',
+        'dark-outline': '#AE8882',
+        'dark-outline-variant': '#5D3F3A',
+        'dark-inverse-surface': '#FDDBD5',
+        'dark-inverse-on-surface': '#402B28',
+        'dark-inverse-primary': '#C00000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Almarai"', 'sans-serif'],
+        'headline': ['"Almarai"', 'sans-serif'],
+        'title': ['"Almarai"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Almarai"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@700;800&amp;family=Rubik:wght@400;500&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased overflow-x-hidden">
+
+  <div class="min-h-screen w-full max-w-[390px] bg-light-surface flex flex-col relative pb-8 overflow-x-hidden">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant/50 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrfl0wzizP6w7fCNAiHKuRvT7XdgsfqNuQ5XTA8u28BG7rQNrropMmPAITjw_q1NFnvqM6pBZ4fS5xPBi43HIj4pCNgWCMIDLmOLeSclvAB_gUgnk3SHKPifQF2e2R8hJ6Z135UAODat2Ix_LEMj58OnNjgFYCJG1n9nheHEDf-QGBUY0fuMH8CTRz27uG3YO4WrtmmGU5TQAFb4nUIpL4w6759QCoYt6PRvzOJ43pdmmAZ-lXbiB1xzmv" alt="شعار كصك ستور" class="w-11 h-11 rounded object-contain bg-light-surface-container-lowest border border-light-outline-variant/40 p-gutter-xs shrink-0" data-stitch-original-src="90e57f9f414f1b41===../../uploads/img_1222-df8d33.jpg">
+        <div class="min-w-0">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">إدارة الأصناف</h1>
+          <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">كصك ستور • الأسعار والتخفيضات</p>
+        </div>
+      </div>
+
+      <!-- Add New Product Button -->
+      <button id="open-add-btn" type="button" class="inline-flex items-center gap-gutter-xs min-h-10 px-gutter-md rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">إضافة صنف</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Category Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+        <button type="button" data-filter="all" class="filter-chip min-h-9 px-gutter-md rounded-full bg-light-primary text-light-on-primary font-body text-label-sm shrink-0">الكل (3)</button>
+        <button type="button" data-filter="أطقم عشاء" class="filter-chip min-h-9 px-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant/60 font-body text-label-sm shrink-0">أطقم عشاء</button>
+        <button type="button" data-filter="أجهزة منزلية" class="filter-chip min-h-9 px-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant/60 font-body text-label-sm shrink-0">أجهزة منزلية</button>
+        <button type="button" data-filter="أدوات مطبخ" class="filter-chip min-h-9 px-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant/60 font-body text-label-sm shrink-0">أدوات مطبخ</button>
+      </div>
+
+      <!-- Product Management Cards -->
+      <section id="catalog-list" aria-label="قائمة الأصناف" class="flex flex-col gap-gutter-md">
+
+        <!-- Item 1 (With Active Discount Example) -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-cat="أطقم عشاء" class="catalog-card bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZV1pJzRUDzlabZCa50YtEMnpVLlR4TfHx9qimkSWcNR9yBwcqKIhgljUKlRLrcZTf8g0m2jaCIYopRTewuz3IG6CQqlotHkIdGhZrIfbKaVuEgvKNuj8SVWdZpM0Sx7nVaA0YdupC2pjkRrdekEbxS7k3VFeQyQbiISLCZ6bSOV-Isy9TuXdx2tMaVKOi58vy3sdtfMg45L36XAZ9PKAEyERNQOYOa4EwPfUEsZsT_dtxoTftQi7l0Q" alt="طقم سفرة سيراميك أبيض" class="w-20 h-20 rounded object-cover bg-light-surface-container-low shrink-0" data-stitch-original-src="1c0cf75ce9b41c22===../../images/dinnerware_set.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface item-name">طقم سفرة سيراميك أبيض</h2>
+                <span class="discount-badge inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm shrink-0">تخفيض 15%</span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">أطقم عشاء • بالمخزن: <span class="font-mono tabular-nums item-stock">6</span></p>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums item-final-price">123.25 د.ل</span>
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-on-surface-variant line-through tabular-nums item-old-price">145.00 د.ل</span>
+              </div>
+            </div>
+          </div>
+
+          <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant/40">
+            <button type="button" class="edit-item-btn min-h-10 px-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 hover:bg-light-surface-container flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm">تعديل الصنف</span>
+            </button>
+            <button type="button" class="discount-item-btn min-h-10 px-gutter-md rounded-full bg-light-primary/10 text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">percent</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm">تعديل التخفيض</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Item 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-cat="أجهزة منزلية" class="catalog-card bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUAcF9W4VM5vSQc5h7j74C4_2WTGilXGB9xNdJJxJWQTt7boH60XxI8jGewFQCwcLwKVb5HZvt9CxAgwwWXDjGiU9wL2FIO4OJlgHvo-Gq7mbIBnIO-h6Vc38DJPonynMTSevVhHUnPS31wimsV05hF3FjtY-UH76agtz06gn2XiQUY_KPm2Bk9N_ZKJ_O9lDPSiRSzQXMhTbsmb6anBouhF-xkmdarbtTMyM_e3mX2ga1KGRY0jkHi0c" alt="غلاية كهربائية ستانلس ستيل" class="w-20 h-20 rounded object-cover bg-light-surface-container-low shrink-0" data-stitch-original-src="22bb927e01d4e8d2===../../images/electric_kettle.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface item-name">غلاية كهربائية ستانلس ستيل</h2>
+                <span class="discount-badge hidden inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm shrink-0"></span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">أجهزة منزلية • بالمخزن: <span class="font-mono tabular-nums item-stock">9</span></p>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums item-final-price">85.00 د.ل</span>
+                <span data-design-text-token="label-sm" class="hidden font-mono text-label-sm text-light-on-surface-variant line-through tabular-nums item-old-price">85.00 د.ل</span>
+              </div>
+            </div>
+          </div>
+
+          <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant/40">
+            <button type="button" class="edit-item-btn min-h-10 px-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 hover:bg-light-surface-container flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm">تعديل الصنف</span>
+            </button>
+            <button type="button" class="discount-item-btn min-h-10 px-gutter-md rounded-full bg-light-primary/10 text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">percent</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm">إضافة تخفيض</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Item 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-cat="أدوات مطبخ" class="catalog-card bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8cwJjWlC5thij7cQFsrZ810t8GVYve4HZD3yCFKLSS-rcIAPFAbbqC9DsK2FhNp32obS8GCL4TpPF6DM8E3eZ4fq_7PYAHiWbPcX0x6X8YCQj11L6suQ_QQf2W_A7otUD49Zyey0YrmT_3D_tI3pLDc9GXqbdsUCsGGGjhsmC_CPLA_KarWSGpImlvaadrMPwMe1KKgCWSy8--QZUcMhoRbhWmzuwWUb0EczPeQWjdGcyIahAA_wj9qxV" alt="طنجرة جرانيت بغطاء زجاجي" class="w-20 h-20 rounded object-cover bg-light-surface-container-low shrink-0" data-stitch-original-src="0aa28e4342d91cff===../../images/granite_cookware.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface item-name">طنجرة جرانيت بغطاء زجاجي</h2>
+                <span class="discount-badge hidden inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm shrink-0"></span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">أدوات مطبخ • بالمخزن: <span class="font-mono tabular-nums item-stock">4</span></p>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums item-final-price">110.00 د.ل</span>
+                <span data-design-text-token="label-sm" class="hidden font-mono text-label-sm text-light-on-surface-variant line-through tabular-nums item-old-price">110.00 د.ل</span>
+              </div>
+            </div>
+          </div>
+
+          <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant/40">
+            <button type="button" class="edit-item-btn min-h-10 px-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 hover:bg-light-surface-container flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm">تعديل الصنف</span>
+            </button>
+            <button type="button" class="discount-item-btn min-h-10 px-gutter-md rounded-full bg-light-primary/10 text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">percent</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm">إضافة تخفيض</span>
+            </button>
+          </footer>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Add / Edit / Discount Modal Sheet -->
+    <div id="item-modal" hidden class="fixed inset-0 z-40 max-w-[390px] mx-auto bg-light-on-surface/50 flex items-end">
+      <div class="w-full bg-light-surface rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md shadow-xl border-t border-light-outline-variant">
+        <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant/40 pb-gutter-sm">
+          <h2 id="modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">إضافة أو تعديل صنف</h2>
+          <button id="close-modal-btn" type="button" aria-label="إغلاق" class="w-10 h-10 rounded-full bg-light-surface-container-low flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </header>
+
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="field-name" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">اسم الصنف</label>
+            <input id="field-name" type="text" placeholder="مثال: طقم كؤوس كريستال 6 قطع" class="w-full min-h-12 px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant/70 font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="field-price" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">السعر (د.ل)</label>
+              <input id="field-price" type="number" step="0.5" placeholder="145" class="w-full min-h-12 px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant/70 font-mono text-mono-md tabular-nums focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="field-discount" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">نسبة التخفيض (%)</label>
+              <input id="field-discount" type="number" min="0" max="90" placeholder="15" class="w-full min-h-12 px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant/70 font-mono text-mono-md tabular-nums focus:border-light-primary focus:ring-light-primary">
+            </div>
+          </div>
+
+          <div class="p-gutter-md rounded bg-light-surface-container-low flex items-center justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">السعر النهائي للزبون:</span>
+            <span id="preview-final-price" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">0.00 د.ل</span>
+          </div>
+
+          <button id="save-item-btn" type="button" class="w-full min-h-12 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container">
+            حفظ التعديلات
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const modal = document.getElementById('item-modal');
+      const modalTitle = document.getElementById('modal-title');
+      const openAddBtn = document.getElementById('open-add-btn');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+      const fieldName = document.getElementById('field-name');
+      const fieldPrice = document.getElementById('field-price');
+      const fieldDiscount = document.getElementById('field-discount');
+      const previewFinal = document.getElementById('preview-final-price');
+      const saveBtn = document.getElementById('save-item-btn');
+
+      function updatePreview() {
+        const p = parseFloat(fieldPrice.value) || 0;
+        const d = Math.max(0, Math.min(90, parseFloat(fieldDiscount.value) || 0));
+        const final = p * (1 - d / 100);
+        previewFinal.textContent = final.toFixed(2) + ' د.ل';
+      }
+
+      fieldPrice.addEventListener('input', updatePreview);
+      fieldDiscount.addEventListener('input', updatePreview);
+
+      openAddBtn.addEventListener('click', () => {
+        modalTitle.textContent = 'إضافة صنف جديد';
+        fieldName.value = '';
+        fieldPrice.value = '120';
+        fieldDiscount.value = '0';
+        updatePreview();
+        modal.hidden = false;
+      });
+
+      document.querySelectorAll('.edit-item-btn, .discount-item-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.catalog-card');
+          modalTitle.textContent = btn.classList.contains('discount-item-btn') ? 'إضافة أو تعديل تخفيض' : 'تعديل بيانات الصنف';
+          fieldName.value = card.querySelector('.item-name').textContent.trim();
+          const priceText = card.querySelector('.item-old-price').textContent || card.querySelector('.item-final-price').textContent;
+          fieldPrice.value = parseFloat(priceText) || 0;
+          fieldDiscount.value = btn.classList.contains('discount-item-btn') ? '15' : '0';
+          updatePreview();
+          modal.hidden = false;
+        });
+      });
+
+      closeModalBtn.addEventListener('click', () => { modal.hidden = true; });
+      saveBtn.addEventListener('click', () => { modal.hidden = true; });
+
+      document.querySelectorAll('.filter-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const f = chip.getAttribute('data-filter');
+          document.querySelectorAll('.filter-chip').forEach((c) => {
+            c.className = 'filter-chip min-h-9 px-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant/60 font-body text-label-sm shrink-0';
+          });
+          chip.className = 'filter-chip min-h-9 px-gutter-md rounded-full bg-light-primary text-light-on-primary font-body text-label-sm shrink-0';
+          document.querySelectorAll('.catalog-card').forEach((card) => {
+            card.hidden = !(f === 'all' || card.getAttribute('data-cat') === f);
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

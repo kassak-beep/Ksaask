@@ -1,0 +1,411 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة موظف المحل — كصك ستور</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="bcd567c63b07ed52===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C80000',
+        'success': '#14532D',
+        'on-success': '#FFFFFF',
+        'success-container': '#C3FFCE',
+        'on-success-container': '#00210D',
+        'warning': '#904D00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDCC3',
+        'on-warning-container': '#2F1500',
+        'light-primary': '#9B0000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C80000',
+        'light-on-primary-container': '#FFD5CF',
+        'light-secondary': '#AB3426',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD6E5B',
+        'light-on-secondary-container': '#6D0201',
+        'light-tertiary': '#003CBD',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0050F4',
+        'light-on-tertiary-container': '#D7DDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#291714',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#F4D2CD',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EE',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FFE2DD',
+        'light-surface-container-highest': '#FDDBD5',
+        'light-on-surface': '#291714',
+        'light-surface-variant': '#FFDAD4',
+        'light-on-surface-variant': '#5D3F3A',
+        'light-outline': '#926F69',
+        'light-outline-variant': '#E7BDB6',
+        'light-inverse-surface': '#402B28',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4A8',
+        'dark-primary': '#FFB4A8',
+        'dark-on-primary': '#690000',
+        'dark-primary-container': '#C80000',
+        'dark-on-primary-container': '#FFD5CF',
+        'dark-secondary': '#FFB4A8',
+        'dark-on-secondary': '#690000',
+        'dark-secondary-container': '#8A1B11',
+        'dark-on-secondary-container': '#FF9A8A',
+        'dark-tertiary': '#B7C4FF',
+        'dark-on-tertiary': '#002681',
+        'dark-tertiary-container': '#0050F4',
+        'dark-on-tertiary-container': '#D7DDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#200F0C',
+        'dark-on-background': '#FDDBD5',
+        'dark-surface': '#200F0C',
+        'dark-surface-dim': '#200F0C',
+        'dark-surface-bright': '#4A3430',
+        'dark-surface-container-lowest': '#1A0A08',
+        'dark-surface-container-low': '#291714',
+        'dark-surface-container': '#2D1B18',
+        'dark-surface-container-high': '#392522',
+        'dark-surface-container-highest': '#45302C',
+        'dark-on-surface': '#FDDBD5',
+        'dark-surface-variant': '#5D3F3A',
+        'dark-on-surface-variant': '#E7BDB6',
+        'dark-outline': '#AE8882',
+        'dark-outline-variant': '#5D3F3A',
+        'dark-inverse-surface': '#FDDBD5',
+        'dark-inverse-on-surface': '#402B28',
+        'dark-inverse-primary': '#C00000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Almarai"', 'sans-serif'],
+        'headline': ['"Almarai"', 'sans-serif'],
+        'title': ['"Almarai"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Almarai"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@700;800&amp;family=Rubik:wght@400;500&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased overflow-x-hidden">
+
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-8 overflow-x-hidden">
+
+    <!-- Sticky Store Staff Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant/50 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrfl0wzizP6w7fCNAiHKuRvT7XdgsfqNuQ5XTA8u28BG7rQNrropMmPAITjw_q1NFnvqM6pBZ4fS5xPBi43HIj4pCNgWCMIDLmOLeSclvAB_gUgnk3SHKPifQF2e2R8hJ6Z135UAODat2Ix_LEMj58OnNjgFYCJG1n9nheHEDf-QGBUY0fuMH8CTRz27uG3YO4WrtmmGU5TQAFb4nUIpL4w6759QCoYt6PRvzOJ43pdmmAZ-lXbiB1xzmv" alt="شعار كصك ستور" class="w-11 h-11 rounded object-contain bg-light-surface-container-lowest border border-light-outline-variant/40 p-gutter-xs shrink-0" data-stitch-original-src="90e57f9f414f1b41===../../uploads/img_1222-df8d33.jpg">
+        <div class="min-w-0">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">لوحة موظف المحل</h1>
+          <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">كصك ستور • معرض مواد منزلية</p>
+        </div>
+      </div>
+
+      <!-- COMPONENT: badge-numeric -->
+      <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary/10 text-light-primary tabular-nums shrink-0">
+        <span data-design-text-token="label-sm" class="font-body text-label-sm">2 نشطة</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Staff Queue Tabs -->
+      <nav aria-label="أقسام الطلبات" class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container-low p-gutter-xs rounded-full border border-light-outline-variant/40">
+        <button id="tab-btn-verify" type="button" class="min-h-[40px] px-gutter-md rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change flex items-center justify-center gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">التحقق من التوفر</span>
+        </button>
+        <button id="tab-btn-prepare" type="button" class="min-h-[40px] px-gutter-md rounded-full bg-transparent text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change flex items-center justify-center gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">الاعتماد والتجهيز</span>
+        </button>
+      </nav>
+
+      <!-- TAB 1: Availability Check Queue -->
+      <section id="panel-verify" aria-label="طلبات التحقق من التوفر" class="flex flex-col gap-gutter-md">
+
+        <!-- Order #4082 Card -->
+        <!-- COMPONENT: card-action -->
+        <article id="order-4082-card" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm border-b border-light-outline-variant/40 pb-gutter-sm">
+            <div>
+              <div class="flex items-center gap-gutter-sm">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">طلب #4082</h2>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">منذ دقيقتين</span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">3 أصناف • 4 قطع • إجمالي 440.00 د.ل</p>
+            </div>
+
+            <!-- COMPONENT: badge-warning -->
+            <span id="order-4082-status" data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container shrink-0">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">hourglass_top</span>
+              <span id="order-4082-status-text" data-design-text-token="label-sm" class="font-body text-label-sm">بانتظار التحقق</span>
+            </span>
+          </header>
+
+          <!-- Checklist of Items to Verify on Shelf -->
+          <div class="flex flex-col gap-gutter-sm">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant text-balance">تأكد من توفر المنتجات في المعرض قبل الحجز المؤقت:</p>
+
+            <!-- Item 1 -->
+            <label class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant/30 cursor-pointer">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <input type="checkbox" checked class="w-5 h-5 rounded-sm text-light-primary border-light-outline focus:ring-light-primary shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZV1pJzRUDzlabZCa50YtEMnpVLlR4TfHx9qimkSWcNR9yBwcqKIhgljUKlRLrcZTf8g0m2jaCIYopRTewuz3IG6CQqlotHkIdGhZrIfbKaVuEgvKNuj8SVWdZpM0Sx7nVaA0YdupC2pjkRrdekEbxS7k3VFeQyQbiISLCZ6bSOV-Isy9TuXdx2tMaVKOi58vy3sdtfMg45L36XAZ9PKAEyERNQOYOa4EwPfUEsZsT_dtxoTftQi7l0Q" alt="طقم سفرة سيراميك أبيض" class="w-11 h-11 rounded object-cover shrink-0" data-stitch-original-src="1c0cf75ce9b41c22===../../images/dinnerware_set.jpg">
+                <div class="min-w-0">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">طقم سفرة سيراميك أبيض</p>
+                  <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">بالمخزن: 6 أطقم</p>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">×1</span>
+            </label>
+
+            <!-- Item 2 -->
+            <label class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant/30 cursor-pointer">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <input type="checkbox" checked class="w-5 h-5 rounded-sm text-light-primary border-light-outline focus:ring-light-primary shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUAcF9W4VM5vSQc5h7j74C4_2WTGilXGB9xNdJJxJWQTt7boH60XxI8jGewFQCwcLwKVb5HZvt9CxAgwwWXDjGiU9wL2FIO4OJlgHvo-Gq7mbIBnIO-h6Vc38DJPonynMTSevVhHUnPS31wimsV05hF3FjtY-UH76agtz06gn2XiQUY_KPm2Bk9N_ZKJ_O9lDPSiRSzQXMhTbsmb6anBouhF-xkmdarbtTMyM_e3mX2ga1KGRY0jkHi0c" alt="غلاية كهربائية ستانلس ستيل" class="w-11 h-11 rounded object-cover shrink-0" data-stitch-original-src="22bb927e01d4e8d2===../../images/electric_kettle.jpg">
+                <div class="min-w-0">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">غلاية كهربائية ستانلس ستيل</p>
+                  <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">بالمخزن: 9 قطع</p>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">×2</span>
+            </label>
+
+            <!-- Item 3 -->
+            <label class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant/30 cursor-pointer">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <input type="checkbox" checked class="w-5 h-5 rounded-sm text-light-primary border-light-outline focus:ring-light-primary shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8cwJjWlC5thij7cQFsrZ810t8GVYve4HZD3yCFKLSS-rcIAPFAbbqC9DsK2FhNp32obS8GCL4TpPF6DM8E3eZ4fq_7PYAHiWbPcX0x6X8YCQj11L6suQ_QQf2W_A7otUD49Zyey0YrmT_3D_tI3pLDc9GXqbdsUCsGGGjhsmC_CPLA_KarWSGpImlvaadrMPwMe1KKgCWSy8--QZUcMhoRbhWmzuwWUb0EczPeQWjdGcyIahAA_wj9qxV" alt="طنجرة جرانيت بغطاء زجاجي" class="w-11 h-11 rounded object-cover shrink-0" data-stitch-original-src="0aa28e4342d91cff===../../images/granite_cookware.jpg">
+                <div class="min-w-0">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">طنجرة جرانيت بغطاء زجاجي</p>
+                  <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">بالمخزن: 4 قطع</p>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">×1</span>
+            </label>
+          </div>
+
+          <!-- Inline Approval Confirmation Message -->
+          <div id="order-4082-approved-note" hidden class="p-gutter-md rounded bg-success-container text-on-success-container flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">تمت الموافقة وحجز الكمية مؤقتاً لمدة 15 دقيقة. أُرسل إشعار نموذج التوصيل للزبون.</p>
+          </div>
+
+          <!-- Action Footer -->
+          <footer id="order-4082-actions" class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <!-- COMPONENT: button-with-icon -->
+            <button id="approve-hold-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container active:scale-[0.98] transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock_clock</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">موافقة وحجز مؤقت</span>
+            </button>
+
+            <!-- COMPONENT: button-secondary -->
+            <button id="reject-stock-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center min-h-[48px] px-gutter-lg rounded-full bg-light-surface-container-lowest text-light-error border border-light-outline-variant hover:bg-light-error-container/30 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">غير متوفر</span>
+            </button>
+          </footer>
+        </article>
+
+      </section>
+
+      <!-- TAB 2: Approved Customer Data -> Prepare & Set Invoice Status -->
+      <section id="panel-prepare" hidden aria-label="الطلبات المعتمدة للتجهيز" class="flex flex-col gap-gutter-md">
+
+        <!-- Order #4079 Card -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm border-b border-light-outline-variant/40 pb-gutter-sm">
+            <div>
+              <div class="flex items-center gap-gutter-sm">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">طلب #4079</h2>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">بيانات الزبون مكتملة</span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">الإجمالي النهائي: 164.00 د.ل</p>
+            </div>
+
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container shrink-0">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm">جاهز للاعتماد</span>
+            </span>
+          </header>
+
+          <!-- Customer Delivery Details -->
+          <div class="bg-light-surface-container-low rounded p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0">location_on</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">حي الياسمين، شارع أنس بن مالك، مبنى 14</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0">call</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums" dir="ltr">+966 55 842 9103</span>
+            </div>
+          </div>
+
+          <!-- Invoice Status Clarity (بالقيمة vs خالص) -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">حالة الفاتورة الموضحة للمندوب:</span>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex items-center gap-gutter-xs p-gutter-sm rounded bg-warning-container/60 border border-warning/30 cursor-pointer">
+                <input type="radio" name="invoice-4079" checked class="text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-warning-container">تحصيل بالقيمة (164 د.ل)</span>
+              </label>
+              <label class="flex items-center gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant/40 cursor-pointer">
+                <input type="radio" name="invoice-4079" class="text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface">خالص / مدفوع مسبقاً</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="order-4079-dispatched-note" hidden class="p-gutter-md rounded bg-success-container text-on-success-container flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">local_shipping</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">تم اعتماد وتجهيز الطلب وإرسال إشعار الاستلام الفوري لمندوب التوصيل.</p>
+          </div>
+
+          <footer id="order-4079-actions" class="pt-gutter-xs">
+            <!-- COMPONENT: button-with-icon -->
+            <button id="dispatch-driver-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container active:scale-[0.98] transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">اعتماد وتجهيز وإشعار المندوب</span>
+            </button>
+          </footer>
+        </article>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const tabVerify = document.getElementById('tab-btn-verify');
+      const tabPrepare = document.getElementById('tab-btn-prepare');
+      const panelVerify = document.getElementById('panel-verify');
+      const panelPrepare = document.getElementById('panel-prepare');
+
+      function setActiveTab(tab) {
+        if (tab === 'verify') {
+          panelVerify.hidden = false;
+          panelPrepare.hidden = true;
+          tabVerify.className = 'min-h-[40px] px-gutter-md rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change flex items-center justify-center gap-gutter-xs';
+          tabPrepare.className = 'min-h-[40px] px-gutter-md rounded-full bg-transparent text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change flex items-center justify-center gap-gutter-xs';
+        } else {
+          panelVerify.hidden = true;
+          panelPrepare.hidden = false;
+          tabPrepare.className = 'min-h-[40px] px-gutter-md rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change flex items-center justify-center gap-gutter-xs';
+          tabVerify.className = 'min-h-[40px] px-gutter-md rounded-full bg-transparent text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change flex items-center justify-center gap-gutter-xs';
+        }
+      }
+
+      tabVerify.addEventListener('click', () => setActiveTab('verify'));
+      tabPrepare.addEventListener('click', () => setActiveTab('prepare'));
+
+      const approveHoldBtn = document.getElementById('approve-hold-btn');
+      const rejectStockBtn = document.getElementById('reject-stock-btn');
+      const statusBadge = document.getElementById('order-4082-status');
+      const statusText = document.getElementById('order-4082-status-text');
+      const approvedNote = document.getElementById('order-4082-approved-note');
+      const actionsRow = document.getElementById('order-4082-actions');
+
+      approveHoldBtn.addEventListener('click', () => {
+        statusBadge.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container shrink-0';
+        statusText.textContent = 'حجز مؤقت 15:00';
+        approvedNote.hidden = false;
+        actionsRow.hidden = true;
+      });
+
+      rejectStockBtn.addEventListener('click', () => {
+        statusBadge.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container shrink-0';
+        statusText.textContent = 'مرفوض — غير متوفر';
+        actionsRow.hidden = true;
+      });
+
+      const dispatchBtn = document.getElementById('dispatch-driver-btn');
+      const dispatchedNote = document.getElementById('order-4079-dispatched-note');
+      const order4079Actions = document.getElementById('order-4079-actions');
+
+      dispatchBtn.addEventListener('click', () => {
+        dispatchedNote.hidden = false;
+        order4079Actions.hidden = true;
+      });
+    })();
+  </script>
+
+
+</body></html>

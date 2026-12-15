@@ -1,0 +1,6 @@
+{
+  "name": "كصك ستور — Kassak Store",
+  "description": "تطبيق كصك ستور للمواد المنزلية — تجربة التسوق، التحقق من التوفر، لوحة الموظف، وواجهة مندوب التوصيل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

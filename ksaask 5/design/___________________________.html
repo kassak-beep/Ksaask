@@ -1,0 +1,464 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرئيسية والفئات — كصك ستور</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="bcd567c63b07ed52===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C80000',
+        'success': '#14532D',
+        'on-success': '#FFFFFF',
+        'success-container': '#C3FFCE',
+        'on-success-container': '#00210D',
+        'warning': '#904D00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDCC3',
+        'on-warning-container': '#2F1500',
+        'light-primary': '#9B0000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C80000',
+        'light-on-primary-container': '#FFD5CF',
+        'light-secondary': '#AB3426',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD6E5B',
+        'light-on-secondary-container': '#6D0201',
+        'light-tertiary': '#003CBD',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0050F4',
+        'light-on-tertiary-container': '#D7DDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#291714',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#F4D2CD',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EE',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FFE2DD',
+        'light-surface-container-highest': '#FDDBD5',
+        'light-on-surface': '#291714',
+        'light-surface-variant': '#FFDAD4',
+        'light-on-surface-variant': '#5D3F3A',
+        'light-outline': '#926F69',
+        'light-outline-variant': '#E7BDB6',
+        'light-inverse-surface': '#402B28',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4A8',
+        'dark-primary': '#FFB4A8',
+        'dark-on-primary': '#690000',
+        'dark-primary-container': '#C80000',
+        'dark-on-primary-container': '#FFD5CF',
+        'dark-secondary': '#FFB4A8',
+        'dark-on-secondary': '#690000',
+        'dark-secondary-container': '#8A1B11',
+        'dark-on-secondary-container': '#FF9A8A',
+        'dark-tertiary': '#B7C4FF',
+        'dark-on-tertiary': '#002681',
+        'dark-tertiary-container': '#0050F4',
+        'dark-on-tertiary-container': '#D7DDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#200F0C',
+        'dark-on-background': '#FDDBD5',
+        'dark-surface': '#200F0C',
+        'dark-surface-dim': '#200F0C',
+        'dark-surface-bright': '#4A3430',
+        'dark-surface-container-lowest': '#1A0A08',
+        'dark-surface-container-low': '#291714',
+        'dark-surface-container': '#2D1B18',
+        'dark-surface-container-high': '#392522',
+        'dark-surface-container-highest': '#45302C',
+        'dark-on-surface': '#FDDBD5',
+        'dark-surface-variant': '#5D3F3A',
+        'dark-on-surface-variant': '#E7BDB6',
+        'dark-outline': '#AE8882',
+        'dark-outline-variant': '#5D3F3A',
+        'dark-inverse-surface': '#FDDBD5',
+        'dark-inverse-on-surface': '#402B28',
+        'dark-inverse-primary': '#C00000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Almarai"', 'sans-serif'],
+        'headline': ['"Almarai"', 'sans-serif'],
+        'title': ['"Almarai"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Almarai"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@700;800&amp;family=Rubik:wght@400;500&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased overflow-x-hidden">
+
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-28 overflow-x-hidden">
+
+    <!-- Sticky Storefront Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant/50 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrfl0wzizP6w7fCNAiHKuRvT7XdgsfqNuQ5XTA8u28BG7rQNrropMmPAITjw_q1NFnvqM6pBZ4fS5xPBi43HIj4pCNgWCMIDLmOLeSclvAB_gUgnk3SHKPifQF2e2R8hJ6Z135UAODat2Ix_LEMj58OnNjgFYCJG1n9nheHEDf-QGBUY0fuMH8CTRz27uG3YO4WrtmmGU5TQAFb4nUIpL4w6759QCoYt6PRvzOJ43pdmmAZ-lXbiB1xzmv" alt="شعار كصك ستور" class="w-11 h-11 rounded object-contain bg-light-surface-container-lowest border border-light-outline-variant/40 p-gutter-xs shrink-0" data-stitch-original-src="90e57f9f414f1b41===../../uploads/img_1222-df8d33.jpg">
+        <div class="min-w-0">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">كصك ستور</h1>
+          <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">معرض مواد منزلية • تسوق واطلب</p>
+        </div>
+      </div>
+
+      <!-- Cart Icon Button with Badge -->
+      <button id="header-cart-btn" type="button" aria-label="سلة المشتريات" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 hover:bg-light-surface-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+        <span id="header-cart-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-1 -left-1 min-w-[20px] h-5 px-1 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-label-sm tabular-nums">4</span>
+      </button>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Search Bar -->
+      <div class="relative">
+        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+        <input id="search-input" type="search" placeholder="ابحث عن طقم عشاء، كريستال، أدوات مطبخ..." class="w-full min-h-12 pr-11 pl-4 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/70 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-light-primary">
+      </div>
+
+      <!-- Categories Grid (Tapping opens internal sub-category breakdown) -->
+      <section aria-label="فئات المعرض" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">تصفح حسب الفئة</h2>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">اضغط لفتح التقسيمة</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Category 1: أطقم عشاء -->
+          <button type="button" data-category="dinnerware" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full text-right bg-light-surface-container-lowest rounded-lg p-gutter-sm shadow-sm border border-light-outline-variant/40 hover:border-light-primary transition-colors duration-state-change flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZV1pJzRUDzlabZCa50YtEMnpVLlR4TfHx9qimkSWcNR9yBwcqKIhgljUKlRLrcZTf8g0m2jaCIYopRTewuz3IG6CQqlotHkIdGhZrIfbKaVuEgvKNuj8SVWdZpM0Sx7nVaA0YdupC2pjkRrdekEbxS7k3VFeQyQbiISLCZ6bSOV-Isy9TuXdx2tMaVKOi58vy3sdtfMg45L36XAZ9PKAEyERNQOYOa4EwPfUEsZsT_dtxoTftQi7l0Q" alt="أطقم عشاء" class="w-full h-28 rounded object-cover bg-light-surface-container-low" data-stitch-original-src="1c0cf75ce9b41c22===../../images/dinnerware_set.jpg">
+            <div class="px-gutter-xs pb-gutter-xs flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أطقم عشاء</h3>
+                <span class="material-symbols-outlined text-[18px] text-light-primary">chevron_left</span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">تبدأ من 120 د.ل</p>
+            </div>
+          </button>
+
+          <!-- Category 2: كريستال -->
+          <button type="button" data-category="crystal" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full text-right bg-light-surface-container-lowest rounded-lg p-gutter-sm shadow-sm border border-light-outline-variant/40 hover:border-light-primary transition-colors duration-state-change flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBi0loG_ZneAr3Pfbkd24Vc_xswbN3h-UBhnm2jwSmI1NHAWaeIolxet8oM0RIgU9VH3E9OAWxT0NBoQ1BtNm5n6r-WWEFbRAAmlOl1bAnVNA1bBEUGz44a3EA70FLhhOeGb9te2kEhn8_KcRjAsWdGjMxU_kwwAZKlq0azhMS6mJmNxt1-l--JZ4up0qZZ_uGeFMib_Nb0_4XTk_eN_Owo6axIfUgmTbl79zCI7ZnW-q1YpxCSBS2lXKf7Fw" alt="كريستال وضيافة" class="w-full h-28 rounded object-cover bg-light-surface-container-low" data-stitch-original-src="138ef05576cb20ee===../../images/crystal_glassware.jpg">
+            <div class="px-gutter-xs pb-gutter-xs flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">كريستال</h3>
+                <span class="material-symbols-outlined text-[18px] text-light-primary">chevron_left</span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">تبدأ من 65 د.ل</p>
+            </div>
+          </button>
+
+          <!-- Category 3: أدوات مطبخ -->
+          <button type="button" data-category="kitchen" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full text-right bg-light-surface-container-lowest rounded-lg p-gutter-sm shadow-sm border border-light-outline-variant/40 hover:border-light-primary transition-colors duration-state-change flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCp1DK8lAuxzpxeKc5ypdUpAI6Ycsyqvd1QNmaXh7Vn11v4qhG5vHrQpsl46HaYkqi5gSgePaXO0wQ0dUhsW6lw5FDZLr_e8zkEm3Fi-3QHCpGsoA67_wEHGYmf2OrAxhVeiVe7dSIIy_MdrUXjWpDsf6CnuS-z7U_BwhKB38SLFqY-TNL0yZpLv3Kpzm_dnqme0rmlQaxyVHLLe13uZASUz1xHcCNL45CSLvU_jfCBIbU1EPwoKb-E" alt="أدوات مطبخ" class="w-full h-28 rounded object-cover bg-light-surface-container-low" data-stitch-original-src="90db3b7ad5dbcdaf===../../images/kitchen_tools.jpg">
+            <div class="px-gutter-xs pb-gutter-xs flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أدوات مطبخ</h3>
+                <span class="material-symbols-outlined text-[18px] text-light-primary">chevron_left</span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">تبدأ من 35 د.ل</p>
+            </div>
+          </button>
+
+          <!-- Category 4: أجهزة منزلية -->
+          <button type="button" data-category="appliances" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full text-right bg-light-surface-container-lowest rounded-lg p-gutter-sm shadow-sm border border-light-outline-variant/40 hover:border-light-primary transition-colors duration-state-change flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUAcF9W4VM5vSQc5h7j74C4_2WTGilXGB9xNdJJxJWQTt7boH60XxI8jGewFQCwcLwKVb5HZvt9CxAgwwWXDjGiU9wL2FIO4OJlgHvo-Gq7mbIBnIO-h6Vc38DJPonynMTSevVhHUnPS31wimsV05hF3FjtY-UH76agtz06gn2XiQUY_KPm2Bk9N_ZKJ_O9lDPSiRSzQXMhTbsmb6anBouhF-xkmdarbtTMyM_e3mX2ga1KGRY0jkHi0c" alt="أجهزة منزلية" class="w-full h-28 rounded object-cover bg-light-surface-container-low" data-stitch-original-src="22bb927e01d4e8d2===../../images/electric_kettle.jpg">
+            <div class="px-gutter-xs pb-gutter-xs flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أجهزة منزلية</h3>
+                <span class="material-symbols-outlined text-[18px] text-light-primary">chevron_left</span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">تبدأ من 85 د.ل</p>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Featured Products with Photo & Price -->
+      <section aria-label="منتجات مختارة" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">الأكثر طلباً في المعرض</h2>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">متوفر للتحقق الفوري</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Featured Product 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm border border-light-outline-variant/40 flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZV1pJzRUDzlabZCa50YtEMnpVLlR4TfHx9qimkSWcNR9yBwcqKIhgljUKlRLrcZTf8g0m2jaCIYopRTewuz3IG6CQqlotHkIdGhZrIfbKaVuEgvKNuj8SVWdZpM0Sx7nVaA0YdupC2pjkRrdekEbxS7k3VFeQyQbiISLCZ6bSOV-Isy9TuXdx2tMaVKOi58vy3sdtfMg45L36XAZ9PKAEyERNQOYOa4EwPfUEsZsT_dtxoTftQi7l0Q" alt="طقم سفرة سيراميك أبيض" class="w-20 h-20 rounded object-cover bg-light-surface-container-low shrink-0" data-stitch-original-src="1c0cf75ce9b41c22===../../images/dinnerware_set.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">طقم سفرة سيراميك أبيض</h3>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">أطقم عشاء • 12 قطعة</p>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">145.00 د.ل</span>
+                <button type="button" data-add-price="145" class="add-to-cart-btn inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md rounded-full bg-light-primary/10 text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">أضف للسلة</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Product 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm border border-light-outline-variant/40 flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBi0loG_ZneAr3Pfbkd24Vc_xswbN3h-UBhnm2jwSmI1NHAWaeIolxet8oM0RIgU9VH3E9OAWxT0NBoQ1BtNm5n6r-WWEFbRAAmlOl1bAnVNA1bBEUGz44a3EA70FLhhOeGb9te2kEhn8_KcRjAsWdGjMxU_kwwAZKlq0azhMS6mJmNxt1-l--JZ4up0qZZ_uGeFMib_Nb0_4XTk_eN_Owo6axIfUgmTbl79zCI7ZnW-q1YpxCSBS2lXKf7Fw" alt="طقم كؤوس وإبريق كريستال" class="w-20 h-20 rounded object-cover bg-light-surface-container-low shrink-0" data-stitch-original-src="138ef05576cb20ee===../../images/crystal_glassware.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">طقم كؤوس وإبريق كريستال</h3>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">كريستال • 7 قطع ضيافة</p>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">195.00 د.ل</span>
+                <button type="button" data-add-price="195" class="add-to-cart-btn inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md rounded-full bg-light-primary/10 text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">أضف للسلة</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Product 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm border border-light-outline-variant/40 flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8cwJjWlC5thij7cQFsrZ810t8GVYve4HZD3yCFKLSS-rcIAPFAbbqC9DsK2FhNp32obS8GCL4TpPF6DM8E3eZ4fq_7PYAHiWbPcX0x6X8YCQj11L6suQ_QQf2W_A7otUD49Zyey0YrmT_3D_tI3pLDc9GXqbdsUCsGGGjhsmC_CPLA_KarWSGpImlvaadrMPwMe1KKgCWSy8--QZUcMhoRbhWmzuwWUb0EczPeQWjdGcyIahAA_wj9qxV" alt="طنجرة جرانيت بغطاء زجاجي" class="w-20 h-20 rounded object-cover bg-light-surface-container-low shrink-0" data-stitch-original-src="0aa28e4342d91cff===../../images/granite_cookware.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">طنجرة جرانيت بغطاء زجاجي</h3>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">أدوات مطبخ • مقاس 24 سم</p>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">110.00 د.ل</span>
+                <button type="button" data-add-price="110" class="add-to-cart-btn inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md rounded-full bg-light-primary/10 text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">أضف للسلة</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Cart Bar -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-[390px] mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/60 px-page-margin py-gutter-md shadow-lg flex items-center justify-between gap-gutter-md">
+      <div>
+        <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant"><span id="footer-count" class="font-mono tabular-nums">4</span> منتجات في السلة</p>
+        <p id="footer-total" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">440.00 د.ل</p>
+      </div>
+
+      <!-- COMPONENT: button-with-icon -->
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-12 px-gutter-lg rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container active:scale-[0.98] transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_cart_checkout</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">عرض السلة والتحقق</span>
+      </button>
+    </footer>
+
+    <!-- Internal Category Breakdown Modal / Drawer (نافذة تقسيمة داخلية) -->
+    <div id="category-modal" hidden class="fixed inset-0 z-40 max-w-[390px] mx-auto bg-light-on-surface/50 flex items-end">
+      <div class="w-full bg-light-surface rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md shadow-xl border-t border-light-outline-variant">
+        <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant/40 pb-gutter-sm">
+          <div>
+            <h2 id="modal-category-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">أطقم عشاء</h2>
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">التقسيمة الداخلية للمنتجات</p>
+          </div>
+          <button id="close-modal-btn" type="button" aria-label="إغلاق النافذة" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </header>
+
+        <!-- Sub-category Chips -->
+        <div id="modal-subcats" class="flex flex-wrap gap-gutter-sm"></div>
+
+        <!-- Filtered Items -->
+        <div id="modal-products" class="flex flex-col gap-gutter-sm max-h-[340px] overflow-y-auto"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="1c0cf75ce9b41c22===../../images/dinnerware_set.jpg|||1c0cf75ce9b41c22===../../images/dinnerware_set.jpg|||138ef05576cb20ee===../../images/crystal_glassware.jpg|||138ef05576cb20ee===../../images/crystal_glassware.jpg|||0aa28e4342d91cff===../../images/granite_cookware.jpg|||90db3b7ad5dbcdaf===../../images/kitchen_tools.jpg|||22bb927e01d4e8d2===../../images/electric_kettle.jpg">
+    (function () {
+      let cartCount = 4;
+      let cartTotal = 440;
+
+      const headerBadge = document.getElementById('header-cart-badge');
+      const footerCount = document.getElementById('footer-count');
+      const footerTotal = document.getElementById('footer-total');
+      const modal = document.getElementById('category-modal');
+      const modalTitle = document.getElementById('modal-category-title');
+      const modalSubcats = document.getElementById('modal-subcats');
+      const modalProducts = document.getElementById('modal-products');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+
+      const catalog = {
+        dinnerware: {
+          title: 'أطقم عشاء',
+          subs: ['الكل', 'أطقم 12 قطعة', 'أطقم 24 قطعة', 'صحون تقديم'],
+          items: [
+            { name: 'طقم سفرة سيراميك أبيض (12 قطعة)', sub: 'أطقم 12 قطعة', price: 145, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDZV1pJzRUDzlabZCa50YtEMnpVLlR4TfHx9qimkSWcNR9yBwcqKIhgljUKlRLrcZTf8g0m2jaCIYopRTewuz3IG6CQqlotHkIdGhZrIfbKaVuEgvKNuj8SVWdZpM0Sx7nVaA0YdupC2pjkRrdekEbxS7k3VFeQyQbiISLCZ6bSOV-Isy9TuXdx2tMaVKOi58vy3sdtfMg45L36XAZ9PKAEyERNQOYOa4EwPfUEsZsT_dtxoTftQi7l0Q' },
+            { name: 'طقم عشاء بورسلين فاخر (24 قطعة)', sub: 'أطقم 24 قطعة', price: 280, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDZV1pJzRUDzlabZCa50YtEMnpVLlR4TfHx9qimkSWcNR9yBwcqKIhgljUKlRLrcZTf8g0m2jaCIYopRTewuz3IG6CQqlotHkIdGhZrIfbKaVuEgvKNuj8SVWdZpM0Sx7nVaA0YdupC2pjkRrdekEbxS7k3VFeQyQbiISLCZ6bSOV-Isy9TuXdx2tMaVKOi58vy3sdtfMg45L36XAZ9PKAEyERNQOYOa4EwPfUEsZsT_dtxoTftQi7l0Q' }
+          ]
+        },
+        crystal: {
+          title: 'كريستال وضيافة',
+          subs: ['الكل', 'كؤوس وأباريق', 'أطقم شاي وقهوة', 'صحون كريستال'],
+          items: [
+            { name: 'طقم كؤوس وإبريق كريستال (7 قطع)', sub: 'كؤوس وأباريق', price: 195, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBi0loG_ZneAr3Pfbkd24Vc_xswbN3h-UBhnm2jwSmI1NHAWaeIolxet8oM0RIgU9VH3E9OAWxT0NBoQ1BtNm5n6r-WWEFbRAAmlOl1bAnVNA1bBEUGz44a3EA70FLhhOeGb9te2kEhn8_KcRjAsWdGjMxU_kwwAZKlq0azhMS6mJmNxt1-l--JZ4up0qZZ_uGeFMib_Nb0_4XTk_eN_Owo6axIfUgmTbl79zCI7ZnW-q1YpxCSBS2lXKf7Fw' },
+            { name: 'طقم فناجين ضيافة كريستال مزخرف', sub: 'أطقم شاي وقهوة', price: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBi0loG_ZneAr3Pfbkd24Vc_xswbN3h-UBhnm2jwSmI1NHAWaeIolxet8oM0RIgU9VH3E9OAWxT0NBoQ1BtNm5n6r-WWEFbRAAmlOl1bAnVNA1bBEUGz44a3EA70FLhhOeGb9te2kEhn8_KcRjAsWdGjMxU_kwwAZKlq0azhMS6mJmNxt1-l--JZ4up0qZZ_uGeFMib_Nb0_4XTk_eN_Owo6axIfUgmTbl79zCI7ZnW-q1YpxCSBS2lXKf7Fw' }
+          ]
+        },
+        kitchen: {
+          title: 'أدوات مطبخ',
+          subs: ['الكل', 'طناجر وقدور', 'أدوات طبخ', 'حافظات'],
+          items: [
+            { name: 'طنجرة جرانيت بغطاء زجاجي 24 سم', sub: 'طناجر وقدور', price: 110, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA8cwJjWlC5thij7cQFsrZ810t8GVYve4HZD3yCFKLSS-rcIAPFAbbqC9DsK2FhNp32obS8GCL4TpPF6DM8E3eZ4fq_7PYAHiWbPcX0x6X8YCQj11L6suQ_QQf2W_A7otUD49Zyey0YrmT_3D_tI3pLDc9GXqbdsUCsGGGjhsmC_CPLA_KarWSGpImlvaadrMPwMe1KKgCWSy8--QZUcMhoRbhWmzuwWUb0EczPeQWjdGcyIahAA_wj9qxV' },
+            { name: 'طقم ملاعق ومغارف ستانلس (7 قطع)', sub: 'أدوات طبخ', price: 65, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCp1DK8lAuxzpxeKc5ypdUpAI6Ycsyqvd1QNmaXh7Vn11v4qhG5vHrQpsl46HaYkqi5gSgePaXO0wQ0dUhsW6lw5FDZLr_e8zkEm3Fi-3QHCpGsoA67_wEHGYmf2OrAxhVeiVe7dSIIy_MdrUXjWpDsf6CnuS-z7U_BwhKB38SLFqY-TNL0yZpLv3Kpzm_dnqme0rmlQaxyVHLLe13uZASUz1xHcCNL45CSLvU_jfCBIbU1EPwoKb-E' }
+          ]
+        },
+        appliances: {
+          title: 'أجهزة منزلية',
+          subs: ['الكل', 'غلايات', 'خلاطات', 'محمصات'],
+          items: [
+            { name: 'غلاية كهربائية ستانلس ستيل 1.7 لتر', sub: 'غلايات', price: 85, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBUAcF9W4VM5vSQc5h7j74C4_2WTGilXGB9xNdJJxJWQTt7boH60XxI8jGewFQCwcLwKVb5HZvt9CxAgwwWXDjGiU9wL2FIO4OJlgHvo-Gq7mbIBnIO-h6Vc38DJPonynMTSevVhHUnPS31wimsV05hF3FjtY-UH76agtz06gn2XiQUY_KPm2Bk9N_ZKJ_O9lDPSiRSzQXMhTbsmb6anBouhF-xkmdarbtTMyM_e3mX2ga1KGRY0jkHi0c' }
+          ]
+        }
+      };
+
+      function refreshCart(price) {
+        cartCount += 1;
+        cartTotal += price;
+        headerBadge.textContent = cartCount;
+        footerCount.textContent = cartCount;
+        footerTotal.textContent = cartTotal.toFixed(2) + ' د.ل';
+      }
+
+      document.querySelectorAll('.add-to-cart-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const price = parseFloat(btn.getAttribute('data-add-price')) || 0;
+          refreshCart(price);
+        });
+      });
+
+      function renderModalItems(catKey, activeSub) {
+        const cat = catalog[catKey];
+        const filtered = activeSub === 'الكل' ? cat.items : cat.items.filter((i) => i.sub === activeSub);
+        modalProducts.innerHTML = filtered.map((item) => `
+          <div class="bg-light-surface-container-lowest rounded-lg p-gutter-sm border border-light-outline-variant/40 flex items-center gap-gutter-sm">
+            <img src="${item.img}" alt="${item.name}" class="w-16 h-16 rounded object-cover shrink-0" />
+            <div class="flex-1 min-w-0">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${item.name}</p>
+              <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">${item.price.toFixed(2)} د.ل</p>
+            </div>
+            <button type="button" data-modal-add="${item.price}" class="px-gutter-md min-h-[36px] rounded-full bg-light-primary text-light-on-primary font-body text-label-sm shrink-0">أضف</button>
+          </div>
+        `).join('');
+
+        modalProducts.querySelectorAll('[data-modal-add]').forEach((b) => {
+          b.addEventListener('click', () => refreshCart(parseFloat(b.getAttribute('data-modal-add')) || 0));
+        });
+      }
+
+      function openCategory(catKey) {
+        const cat = catalog[catKey];
+        modalTitle.textContent = cat.title;
+        modalSubcats.innerHTML = cat.subs.map((sub, idx) => `
+          <button type="button" data-sub="${sub}" class="px-gutter-md py-gutter-xs rounded-full font-body text-label-sm border ${idx === 0 ? 'bg-light-primary text-light-on-primary border-light-primary' : 'bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant'}">${sub}</button>
+        `).join('');
+
+        modalSubcats.querySelectorAll('button').forEach((subBtn) => {
+          subBtn.addEventListener('click', () => {
+            modalSubcats.querySelectorAll('button').forEach((b) => {
+              b.className = 'px-gutter-md py-gutter-xs rounded-full font-body text-label-sm border bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant';
+            });
+            subBtn.className = 'px-gutter-md py-gutter-xs rounded-full font-body text-label-sm border bg-light-primary text-light-on-primary border-light-primary';
+            renderModalItems(catKey, subBtn.getAttribute('data-sub'));
+          });
+        });
+
+        renderModalItems(catKey, 'الكل');
+        modal.hidden = false;
+      }
+
+      document.querySelectorAll('.category-card').forEach((card) => {
+        card.addEventListener('click', () => openCategory(card.getAttribute('data-category')));
+      });
+
+      closeModalBtn.addEventListener('click', () => {
+        modal.hidden = true;
+      });
+    })();
+  </script>
+
+
+</body></html>

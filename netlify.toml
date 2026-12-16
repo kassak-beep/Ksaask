@@ -1,0 +1,15 @@
+# The app lives in the "ksaask 5" subfolder: a Vite + React (TypeScript)
+# single-page app installed with npm.
+[build]
+  base = "ksaask 5"
+  # Install dependencies as part of the command so the build also works when it
+  # runs without Netlify's automatic install step (e.g. CLI deploys).
+  command = "npm install --legacy-peer-deps --no-audit --no-fund && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 requires Node 20.19+ or 22.12+.
+  NODE_VERSION = "22"
+  # package.json pins esbuild@^0.25 while Vite 8 declares an optional peer of
+  # esbuild@^0.27 || ^0.28, which makes a plain `npm install` fail with ERESOLVE.
+  NPM_FLAGS = "--legacy-peer-deps"
